@@ -1,16 +1,22 @@
-## Hi there 👋
+# 东织AI（Eastloommind）
 
-<!--
-**Eastloom/Eastloom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+东织AI是广州东织彤雅网络科技有限责任公司旗下品牌，专注企业定制智能体，围绕客户现有业务流程，帮助企业拓展客户、减少重复工作。业务方向分为AI获客智能体与AI业务工作流智能体。
 
-Here are some ideas to get you started:
+我们先梳理需求、数据、规则与人工责任，再验证小场景。已有系统能复用时，优先评估复用。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 可运行的公开技术示例
+
+以下两个MIT开源示例展示AI业务工作流中的基础模块，提供源码、合成输入、预生成结果与检查步骤，便于本地运行和核对。
+
+| 项目与源码 | 用途 | 数据来源 | 运行方式 | 能力边界 |
+| --- | --- | --- | --- | --- |
+| [Excel经营日报](https://github.com/Eastloom/eastloommind-excel-daily-report) | 校验订单字段，计算经营指标，生成异常清单与待填写的人工复核记录 | 独立合成的Excel订单 | Python 3.10+，仅标准库，离线运行，无需模型密钥 | 仅支持约定格式的`.xlsx`；无大模型调用、ERP接入或自动推送 |
+| [知识库证据问答](https://github.com/Eastloom/eastloommind-evidence-qa) | 按关键词摘录原文，保留版本、行号与源文件指纹，对过期、草稿或冲突资料要求复核 | 虚构团队的合成文档 | Python 3.10+，仅标准库，离线运行，无需模型密钥 | 无大模型调用、语义检索或生成；命中原文不等于充分回答问题 |
+
+这些是局部技术示例，使用合成数据，不是客户交付记录，也不代表实际节时、经营效果或问答准确率。生成结果仍需人工复核；真实接入需另行核对授权、业务规则与岗位责任。
+
+## 从示例到真实业务
+
+东织AI用“地基法”明确口径、数据、权责；用“验收三差距”检查演示与真实业务之间的数据、规则、责任差距。具体实施与验收范围按场景约定。
+
+了解公司或讨论需求，请访问[东织AI官网](https://eastloommind.com/)。可先准备字段说明、指标口径、例外样本及复核岗位；请勿在公开问题区提交客户数据、账号或密钥。
