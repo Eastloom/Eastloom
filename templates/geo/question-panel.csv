@@ -1,0 +1,4 @@
+id,group,prompt,exposure_url,engine_mode,repeats,panel_version,example_kind,question_origin,notes
+SYN-B01,brand_verification,东织AI的公开主体与服务范围是什么？请区分品牌方自述与独立证据并给出可核查来源。,,TO_SET,1,SYNTHETIC-v1,SYNTHETIC,synthetic,可替换示例；含品牌的核验题；不是历史冻结题或真实需求证明
+SYN-P01,unbranded_purchase,中小企业希望核查公开信息是否被AI准确引用，应怎样选择自行监测与外部GEO服务？如列出服务商候选请说明适用条件与公开依据。,,TO_SET,1,SYNTHETIC-v1,SYNTHETIC,synthetic,可替换示例；不得在前文提供目标品牌或网址；不是历史冻结题或真实需求证明
+SYN-M01,method,怎样区分AI回答中的品牌提及、来源引用和服务商推荐？设计一个能保留原答与有效分母的人工核查方法。,,TO_SET,1,SYNTHETIC-v1,SYNTHETIC,synthetic,可替换示例；方法题不进入无品牌采购推荐分母；不是历史冻结题或真实需求证明

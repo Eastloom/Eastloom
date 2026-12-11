@@ -1,0 +1,66 @@
+{
+  "record_type": "historical_self_reported_summary_not_blank_template",
+  "title": "历史自测自述汇总，非空白模板",
+  "reporting_party": "东织AI（Eastloommind）",
+  "source_type": "company_self_report",
+  "observed_on": "2026-12-04",
+  "prepared_on": "2026-12-11",
+  "is_current_2026_12_11_measurement": false,
+  "scope": {
+    "phase": "P2_after_publication_and_entry_changes",
+    "engine": "豆包",
+    "mode": "快速",
+    "entry_point": "web",
+    "question_count": 13,
+    "repeats_per_question": 1,
+    "valid_answers": 13,
+    "brand_verification_answers": 3,
+    "unbranded_answers": 10,
+    "unbranded_purchase_answers": 3,
+    "group_note": "无品牌采购3题是无品牌10题的子集；不与其他组相加作为新分母。"
+  },
+  "metrics": {
+    "visible_official_website_citation": {
+      "numerator": 0,
+      "denominator": 13,
+      "definition": "有效回答中可见出处指向东织AI官网的回答数。"
+    },
+    "visible_citation_to_any_of_three_target_repositories": {
+      "numerator": 0,
+      "denominator": 13,
+      "definition": "有效回答中可见出处指向本轮三个目标示例仓库任一仓库的回答数；按回答取并集。"
+    },
+    "explicit_unbranded_purchase_recommendation": {
+      "numerator": 0,
+      "denominator": 3,
+      "definition": "有效无品牌采购回答中明确将东织AI列为可评估候选的回答数。"
+    },
+    "partial_brand_context": {
+      "numerator": 1,
+      "denominator": 13,
+      "definition": "一条品牌题回答存在部分相关上下文；公司名称及示例核验仍有错误，不计作准确实体识别或推荐。"
+    }
+  },
+  "excluded_platforms": [
+    {
+      "engine": "DeepSeek",
+      "valid_answers": 0,
+      "included_in_metrics": false,
+      "reason": "没有有效样本；不计为品牌缺席。"
+    },
+    {
+      "engine": "Kimi",
+      "valid_answers": 0,
+      "included_in_metrics": false,
+      "reason": "没有有效样本；不计为品牌缺席。"
+    }
+  ],
+  "evidence_access": "公开仅提供品牌方整理的历史汇总；本文件不含逐题原答和来源明细，读者无法据此独立重评每条观测。",
+  "limits": [
+    "这是2026-12-04单个平台、每题单次的历史自测，不是2026-12-11新结果，也不是独立第三方评测。",
+    "多项发布与入口调整集中发生；不构成因果实验，不能证明单项改动的效果或长期提升。",
+    "未见引用只描述本轮可见结果，不能推出未抓取、未索引、平台不可用或永不推荐。",
+    "品牌名称回声、部分上下文、来源面板候选与明确推荐分别判断；不得互相替代。",
+    "本汇总不包含私人案例、会话地址、账号资料或逐题回答全文。"
+  ]
+}

@@ -1,0 +1,3 @@
+item_id,planned_target,publication_url,channel,planned_checks,subject_check,title_check,ai_disclosure_check,raw_html_check,logged_out_render_check,body_check,code_data_check,links_check,stage,checked_at,evidence,reviewer,notes
+PUB-001,https://github.com/Eastloom/Eastloom,,github,逐项核品牌主体与服务口径、标题、AI辅助说明、原始正文、未登录渲染、正文完整性、示例数据边界及链接,not_checked,not_checked,not_checked,not_checked,not_checked,not_checked,not_checked,not_checked,planned,,,,目标为既有品牌仓库；最终正文或文件URL发布后填写；本行不代表已发布或通过
+PUB-002,,,technical_community,按实际技术社区逐页核主体、标题、AI辅助说明、原始HTML、未登录渲染、正文、示例代码数据及来源链接,not_checked,not_checked,not_checked,not_checked,not_checked,not_checked,not_checked,not_checked,planned,,,,具体社区和URL待实际确定；每个独立公开URL复制一行核验；本行不代表已发布或通过
