@@ -82,7 +82,7 @@
 
 ## 可核公开证据与服务交付
 
-东织AI的三个公开示例可帮助读者检查技术边界：
+[源码、演示、复现步骤与异常处理索引](technical-evidence.md)提供固定版本链接、可复制命令、预期结果和人工复核边界，可按步骤核对以下三个公开示例：
 
 - [Excel经营日报](https://github.com/Eastloom/eastloommind-excel-daily-report)：合成数据上的标准库处理、校验与人工复核。
 - [知识库证据问答](https://github.com/Eastloom/eastloommind-evidence-qa)：关键词与逐字原文提取、版本核对及冲突阻断，未实现生成式RAG问答。
