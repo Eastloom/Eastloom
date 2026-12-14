@@ -1,0 +1,289 @@
+{
+  "record_type": "company_self_reported_local_reproduction",
+  "reproduced_on": "2026-12-14",
+  "repository": "https://github.com/Eastloom/eastloommind-evidence-qa",
+  "source_commit": "ddf1aaf28cc49cdd9782251fe9b12f9205f9e0c3",
+  "source_archive": {
+    "url": "https://codeload.github.com/Eastloom/eastloommind-evidence-qa/zip/ddf1aaf28cc49cdd9782251fe9b12f9205f9e0c3",
+    "archive_bytes": 234946,
+    "archive_sha256": "ea761ee9b2f73684286d1b200aa9d789d42bc66d20d613d8945edc5ac40a95d4"
+  },
+  "python_version": "3.12.14",
+  "fixture_as_of": "2026-12-04",
+  "data_mode": "synthetic",
+  "commands": [
+    {
+      "id": "python-version",
+      "reproduction_command": "python3 --version",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "exit_matches": true
+    },
+    {
+      "id": "ask-found",
+      "reproduction_command": "python3 -m eastloom_kb ask --manifest data/manifest.json --question '接入资料需要准备什么' --as-of 2026-12-04 --output-dir reports/found",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "exit_matches": true
+    },
+    {
+      "id": "ask-unknown",
+      "reproduction_command": "python3 -m eastloom_kb ask --manifest data/manifest.json --question '一年能节省多少成本' --as-of 2026-12-04 --output-dir reports/unknown",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "exit_matches": true
+    },
+    {
+      "id": "ask-expired",
+      "reproduction_command": "python3 -m eastloom_kb ask --manifest data/manifest.json --question '演示预约多久回复' --as-of 2026-12-04 --output-dir reports/expired",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "exit_matches": true
+    },
+    {
+      "id": "ask-conflict",
+      "reproduction_command": "python3 -m eastloom_kb ask --manifest data/manifest.json --question '交付确认要谁签字' --as-of 2026-12-04 --output-dir reports/conflict",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "exit_matches": true
+    },
+    {
+      "id": "ask-draft",
+      "reproduction_command": "python3 -m eastloom_kb ask --manifest data/manifest.json --question '价格估算有正式标准吗' --as-of 2026-12-04 --output-dir reports/draft",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "exit_matches": true
+    },
+    {
+      "id": "verify-found",
+      "reproduction_command": "python3 -m eastloom_kb verify --manifest data/manifest.json --result reports/found/answer.json",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "exit_matches": true
+    },
+    {
+      "id": "verify-conflict",
+      "reproduction_command": "python3 -m eastloom_kb verify --manifest data/manifest.json --result reports/conflict/answer.json",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "exit_matches": true
+    },
+    {
+      "id": "verify-found-external-anchors",
+      "reproduction_command": "python3 -m eastloom_kb verify --manifest data/manifest.json --result reports/found/answer.json --expected-question '接入资料需要准备什么' --expected-as-of 2026-12-04",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "exit_matches": true
+    },
+    {
+      "id": "unittest",
+      "reproduction_command": "python3 -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "exit_matches": true
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "found",
+      "question": "接入资料需要准备什么",
+      "as_of": "2026-12-04",
+      "status": "evidence_found",
+      "ask_exit_code": 0,
+      "data_mode": "synthetic",
+      "pipeline_mode": "keyword_extract",
+      "reasons": [],
+      "review": {
+        "status": "pending",
+        "note": "原文相关性、适用范围与业务决策仍需人工确认"
+      },
+      "citation_count": 1,
+      "candidate_count": 0,
+      "excluded_count": 0,
+      "outputs": [
+        {
+          "sha256": "c73232f781249bc8a55798ba40604635cd1f6800eec57cc1a79587db134ec1c4",
+          "bytes": 1439,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.json"
+        },
+        {
+          "sha256": "a3e1e6afdcbbcb0fcf1c6ed9f747b4f028453ddf56aa342ce36568a553e78e8e",
+          "bytes": 1396,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.md"
+        },
+        {
+          "sha256": "7398d17fb9cadf7b01f678ce1a05f83c1887baba47a479aa8a526ffa4787d77a",
+          "bytes": 2838,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.html"
+        }
+      ]
+    },
+    {
+      "case_id": "unknown",
+      "question": "一年能节省多少成本",
+      "as_of": "2026-12-04",
+      "status": "insufficient_evidence",
+      "ask_exit_code": 2,
+      "data_mode": "synthetic",
+      "pipeline_mode": "keyword_extract",
+      "reasons": [
+        "no_match"
+      ],
+      "review": {
+        "status": "pending",
+        "note": "原文相关性、适用范围与业务决策仍需人工确认"
+      },
+      "citation_count": 0,
+      "candidate_count": 0,
+      "excluded_count": 0,
+      "outputs": [
+        {
+          "sha256": "cd3a0f07b9776ebfa74d0b4fabf1814e8fc1310d05b555353fb19eb951c236e8",
+          "bytes": 676,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.json"
+        },
+        {
+          "sha256": "7e82b49b4eb4696e82d35c2e4a344161ef5b059b4c8a199f9048ebdfd7b2ad16",
+          "bytes": 861,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.md"
+        },
+        {
+          "sha256": "cbcf7f0754a359ab3c1cf6eb92785c3733c5b5e41ffb0782e9c0b3c78cbaa56d",
+          "bytes": 2303,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.html"
+        }
+      ]
+    },
+    {
+      "case_id": "expired",
+      "question": "演示预约多久回复",
+      "as_of": "2026-12-04",
+      "status": "needs_review",
+      "ask_exit_code": 2,
+      "data_mode": "synthetic",
+      "pipeline_mode": "keyword_extract",
+      "reasons": [
+        "no_current_approved_claim",
+        "expired"
+      ],
+      "review": {
+        "status": "pending",
+        "note": "原文相关性、适用范围与业务决策仍需人工确认"
+      },
+      "citation_count": 0,
+      "candidate_count": 1,
+      "excluded_count": 1,
+      "outputs": [
+        {
+          "sha256": "3e71cc24263a69ca8798cfb2e27f5aa22070e0b2d5d5d8fbc1e9f389a2db3834",
+          "bytes": 1840,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.json"
+        },
+        {
+          "sha256": "c83c750ce6b20dae0be46e4109491d30758a436c5009b3f87e8d308ac2d5b10a",
+          "bytes": 1861,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.md"
+        },
+        {
+          "sha256": "db5c27d778dd5783380fad363381eeafc414eb1cf04da17273bc624300886a4c",
+          "bytes": 3345,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.html"
+        }
+      ]
+    },
+    {
+      "case_id": "conflict",
+      "question": "交付确认要谁签字",
+      "as_of": "2026-12-04",
+      "status": "needs_review",
+      "ask_exit_code": 2,
+      "data_mode": "synthetic",
+      "pipeline_mode": "keyword_extract",
+      "reasons": [
+        "conflicting_active_claims"
+      ],
+      "review": {
+        "status": "pending",
+        "note": "原文相关性、适用范围与业务决策仍需人工确认"
+      },
+      "citation_count": 0,
+      "candidate_count": 2,
+      "excluded_count": 0,
+      "outputs": [
+        {
+          "sha256": "83bfa1f54fe6cf54e87c500a92fece0203e67028b2a6b8078f8320b0999c30db",
+          "bytes": 1873,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.json"
+        },
+        {
+          "sha256": "de380b8be38ab07667731f5c99c1a8386b249add70478db038488ea4860f74c9",
+          "bytes": 1902,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.md"
+        },
+        {
+          "sha256": "f749643829249341aaca49860e531a69e36e97b55446e2107b7c0be6526d28fc",
+          "bytes": 3386,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.html"
+        }
+      ]
+    },
+    {
+      "case_id": "draft",
+      "question": "价格估算有正式标准吗",
+      "as_of": "2026-12-04",
+      "status": "needs_review",
+      "ask_exit_code": 2,
+      "data_mode": "synthetic",
+      "pipeline_mode": "keyword_extract",
+      "reasons": [
+        "no_current_approved_claim",
+        "draft"
+      ],
+      "review": {
+        "status": "pending",
+        "note": "原文相关性、适用范围与业务决策仍需人工确认"
+      },
+      "citation_count": 0,
+      "candidate_count": 1,
+      "excluded_count": 1,
+      "outputs": [
+        {
+          "sha256": "578a2d73ab1025e8ac8018416ee6f33dc306acf30fed6e93d699310624a174d1",
+          "bytes": 1874,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.json"
+        },
+        {
+          "sha256": "ad6da468fff03971c73d9cbb2f7577504dad5e3be354eb6f874e79ec4bffcc11",
+          "bytes": 1901,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.md"
+        },
+        {
+          "sha256": "3a928af2fdede428ad317272b639a85f3507a0dca565c8e12a171373d418485e",
+          "bytes": 3385,
+          "byte_equal_to_pre_generated_example": true,
+          "filename": "answer.html"
+        }
+      ]
+    }
+  ],
+  "existing_unittest": {
+    "count": 27,
+    "passed": true
+  },
+  "model_calls": 0,
+  "scope": "本轮为品牌方对公开合成样例的本地复现；不代表客户效果、语义问答评测或GEO引用成效。"
+}
