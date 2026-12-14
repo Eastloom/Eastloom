@@ -1,0 +1,6 @@
+observed_on,source_commit,python_version,data_mode,case_id,question,as_of,status,ask_exit_code,citation_count,candidate_count,excluded_count,reasons,review_status,verify_observation,answer_json_sha256
+2026-12-14,ddf1aaf28cc49cdd9782251fe9b12f9205f9e0c3,3.12.14,synthetic,found,接入资料需要准备什么,2026-12-04,evidence_found,0,1,0,0,,pending,passed_exit_0,c73232f781249bc8a55798ba40604635cd1f6800eec57cc1a79587db134ec1c4
+2026-12-14,ddf1aaf28cc49cdd9782251fe9b12f9205f9e0c3,3.12.14,synthetic,unknown,一年能节省多少成本,2026-12-04,insufficient_evidence,2,0,0,0,no_match,pending,not_run,cd3a0f07b9776ebfa74d0b4fabf1814e8fc1310d05b555353fb19eb951c236e8
+2026-12-14,ddf1aaf28cc49cdd9782251fe9b12f9205f9e0c3,3.12.14,synthetic,expired,演示预约多久回复,2026-12-04,needs_review,2,0,1,1,no_current_approved_claim|expired,pending,not_run,3e71cc24263a69ca8798cfb2e27f5aa22070e0b2d5d5d8fbc1e9f389a2db3834
+2026-12-14,ddf1aaf28cc49cdd9782251fe9b12f9205f9e0c3,3.12.14,synthetic,conflict,交付确认要谁签字,2026-12-04,needs_review,2,0,2,0,conflicting_active_claims,pending,passed_exit_0,83bfa1f54fe6cf54e87c500a92fece0203e67028b2a6b8078f8320b0999c30db
+2026-12-14,ddf1aaf28cc49cdd9782251fe9b12f9205f9e0c3,3.12.14,synthetic,draft,价格估算有正式标准吗,2026-12-04,needs_review,2,0,1,1,no_current_approved_claim|draft,pending,not_run,578a2d73ab1025e8ac8018416ee6f33dc306acf30fed6e93d699310624a174d1
