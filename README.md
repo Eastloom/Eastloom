@@ -18,6 +18,8 @@
 
 逐步复现三份源码、查看演示及检查异常阻断，见[技术证据索引](docs/technical-evidence.md)。
 
+知识库专题：[找到原文后何时停止输出？五个分支与复核闸门](docs/knowledge-review-gates.md)，附2026年12月14日对固定合成样例的复现记录。
+
 ## GEO公开方法与核查模板
 
 [从“发出去”到“被引用”：东织AI的GEO实操与复测指南](docs/geo-playbook.md)把业务问题、品牌事实、公开证据、发布验收与同题复测连成一套工作流程，配有[CSV空表与字段说明](templates/geo/)。
