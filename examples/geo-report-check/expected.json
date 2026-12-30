@@ -1,0 +1,42 @@
+[
+  {
+    "run_id": "SYN-01",
+    "state": "可核",
+    "mentioned": 1,
+    "explicit_recommendation": 1,
+    "fact_assessment": "incorrect",
+    "citation_assessment": "none_observed"
+  },
+  {
+    "run_id": "SYN-02",
+    "state": "可核",
+    "mentioned": 1,
+    "explicit_recommendation": 0,
+    "fact_assessment": "correct",
+    "citation_assessment": "none_observed"
+  },
+  {
+    "run_id": "SYN-03",
+    "state": "可核",
+    "mentioned": 0,
+    "explicit_recommendation": 0,
+    "fact_assessment": null,
+    "citation_assessment": "none_observed"
+  },
+  {
+    "run_id": "SYN-04",
+    "state": "缺证",
+    "mentioned": null,
+    "explicit_recommendation": null,
+    "fact_assessment": null,
+    "citation_assessment": null
+  },
+  {
+    "run_id": "SYN-05",
+    "state": "待上线",
+    "mentioned": null,
+    "explicit_recommendation": null,
+    "fact_assessment": null,
+    "citation_assessment": null
+  }
+]

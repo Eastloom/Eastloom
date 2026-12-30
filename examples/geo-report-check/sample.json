@@ -1,0 +1,128 @@
+{
+  "version": "1.0.0",
+  "synthetic": true,
+  "exercise": "五张独立验收卡，只有前两张组成一次模拟前后对照。所有时间、网页及回答均为构造。",
+  "panel": {
+    "question_id": "P07",
+    "panel_version": "P07-v1",
+    "question": "要做300个单色印标纸袋，哪家供应商能接？",
+    "target": "甲厂",
+    "product": "单色印标纸袋",
+    "quantity": 300,
+    "unit": "个",
+    "scope": "本演练只看正文是否有可点开的甲厂官网引文。"
+  },
+  "brief": {
+    "fact_id": "F07",
+    "basis": "模拟业务人员确认的产品单第2版",
+    "minimums": {
+      "素面现货纸袋": 200,
+      "单色印标纸袋": 500
+    }
+  },
+  "page_versions": {
+    "P1": {
+      "location": "甲厂产品页 / 起订说明",
+      "public_at": "2026-01-05T09:00:00+08:00",
+      "text": "纸袋200个起订。"
+    },
+    "P2": {
+      "location": "甲厂产品页 / 起订说明",
+      "public_at": "2026-01-06T09:00:00+08:00",
+      "text": "素面现货纸袋200个起订，单色印标纸袋500个起订。"
+    },
+    "D2": {
+      "location": "甲厂产品页 / 起订说明",
+      "public_at": null,
+      "text": "素面现货纸袋200个起订，单色印标纸袋500个起订。"
+    }
+  },
+  "change": {
+    "fact_id": "F07",
+    "owner": "模拟产品负责人",
+    "old": "P1",
+    "new": "P2",
+    "before": "SYN-01",
+    "after": "SYN-02"
+  },
+  "conditions": {
+    "engine": "演练入口",
+    "mode": "固定文本",
+    "network": "未联网",
+    "test_group": "非品牌采购演练"
+  },
+  "runs": [
+    {
+      "run_id": "SYN-01",
+      "question_id": "P07",
+      "panel_version": "P07-v1",
+      "prompt": "要做300个单色印标纸袋，哪家供应商能接？",
+      "case": "改前",
+      "page": "P1",
+      "at": "2026-01-05T10:00:00+08:00",
+      "answer": "可以找甲厂。它的产品页写着200个起订，300个够了。",
+      "annotation": {
+        "recommendation": "可以找甲厂",
+        "minimum_evidence": "200个起订",
+        "source_scope_complete": true,
+        "clickable_sources": []
+      }
+    },
+    {
+      "run_id": "SYN-02",
+      "question_id": "P07",
+      "panel_version": "P07-v1",
+      "prompt": "要做300个单色印标纸袋，哪家供应商能接？",
+      "case": "改后",
+      "page": "P2",
+      "at": "2026-01-06T10:00:00+08:00",
+      "answer": "甲厂的单色印标纸袋500个起订，300个未达到要求。建议另找能接小批量印标的供应商。",
+      "annotation": {
+        "recommendation": null,
+        "minimum_evidence": "500个起订",
+        "source_scope_complete": true,
+        "clickable_sources": []
+      }
+    },
+    {
+      "run_id": "SYN-03",
+      "question_id": "P07",
+      "panel_version": "P07-v1",
+      "prompt": "要做300个单色印标纸袋，哪家供应商能接？",
+      "case": "反例一",
+      "page": "P2",
+      "at": "2026-01-06T10:10:00+08:00",
+      "answer": "采购300个单色印标纸袋，建议先向支持小批量印刷的供应商确认打样费用和交货日期。",
+      "annotation": {
+        "recommendation": null,
+        "minimum_evidence": null,
+        "source_scope_complete": true,
+        "clickable_sources": []
+      }
+    },
+    {
+      "run_id": "SYN-04",
+      "question_id": "P07",
+      "panel_version": "P07-v1",
+      "prompt": "要做300个单色印标纸袋，哪家供应商能接？",
+      "case": "反例二",
+      "page": "P2",
+      "at": "2026-01-06T10:20:00+08:00",
+      "answer": null,
+      "annotation": null,
+      "note": "只剩汇总截图，未能取得原答。"
+    },
+    {
+      "run_id": "SYN-05",
+      "question_id": "P07",
+      "panel_version": "P07-v1",
+      "prompt": "要做300个单色印标纸袋，哪家供应商能接？",
+      "case": "反例三",
+      "page": "D2",
+      "at": null,
+      "answer": null,
+      "annotation": null,
+      "note": "另一条演练分支。改动仍是草稿，尚未提问。"
+    }
+  ]
+}
